@@ -1,7 +1,12 @@
 {
- "generatedUtc": "2026-12-01T06:20:52Z",
- "asof": "01/12/2026",
+ "generatedUtc": "2026-12-15T06:24:41Z",
+ "asof": "15/12/2026",
  "periods": [
+  {
+   "id": "2026-12",
+   "label": "Tháng 12/2026",
+   "asOf": "15/12/2026"
+  },
   {
    "id": "2026-11",
    "label": "Tháng 11/2026",
@@ -74,8 +79,32 @@
    },
    {
     "m": "T7/26",
-    "cash": 29920000000,
-    "net": null,
+    "cash": 29922363542,
+    "net": -8953967488,
+    "plan": false
+   },
+   {
+    "m": "T8/26",
+    "cash": 27518351894,
+    "net": -2404011648,
+    "plan": false
+   },
+   {
+    "m": "T9/26",
+    "cash": 39661580648,
+    "net": 12143228754,
+    "plan": false
+   },
+   {
+    "m": "T10/26",
+    "cash": 32329753884,
+    "net": -7331826764,
+    "plan": false
+   },
+   {
+    "m": "T11/26",
+    "cash": 42652683254,
+    "net": 10322929370,
     "plan": false
    }
   ],
@@ -120,12 +149,36 @@
    },
    {
     "m": "T7/26",
-    "cash": 29920000000,
-    "net": null,
-    "note": "SỐ THỰC TẾ, quan sát được ngày 17/11/2026 qua ảnh chụp báo cáo dòng tiền tháng 7/2026 trong thư mục Drive 09 TCKT: số dư tiền 4,92 tỷ đ cộng tiền gửi tiết kiệm 25 tỷ đ. Số làm tròn theo báo cáo, không có số đến đơn vị đồng. Cột dòng tiền thực chất để TRỐNG vì báo cáo không có tổng thu và tổng chi tháng 7."
+    "cash": 29922363542,
+    "net": -8953967488,
+    "note": "SỐ THỰC TẾ ĐẾN ĐƠN VỊ ĐỒNG, từ tệp gốc bảng tính đính kèm báo cáo tổng hợp tình hình tài chính T11/2026 phát hành qua hộp thư 14/12/2026. Thay cho con số ~29,92 tỷ đ đọc qua ảnh chụp ở kỳ trước — lệch đúng 2.363.542 đ, tức ước tính cũ đúng hướng. Dòng tiền thực chất T7 nay cũng có: âm 8.953.967.488 đ, xấu hơn kế hoạch 3.885.243.082 đ. Nguyên nhân truy được về khoản mục: thu phí DVVH tháng 7 bằng ĐÚNG 0 đ."
+   },
+   {
+    "m": "T8/26",
+    "cash": 27518351894,
+    "net": -2404011648,
+    "note": "Số thực tế, phát hành 14/12/2026 — trước đó trang này KHÔNG có mốc tiền nào cho 31/08. Đáy tiền của nửa cuối năm. Thu phí DVVH tháng 8 chỉ 3.500.000.000 đ; dòng tiền thực chất âm 2.404.011.648 đ."
+   },
+   {
+    "m": "T9/26",
+    "cash": 39661580648,
+    "net": 12143228754,
+    "note": "Số thực tế, phát hành 14/12/2026. Hồi phục mạnh nhờ thu phí DVVH 19.249.724.532 đ trong tháng; dòng tiền thực chất dương 12.143.228.754 đ, mức dương lớn thứ hai của năm."
+   },
+   {
+    "m": "T10/26",
+    "cash": 32329753884,
+    "net": -7331826764,
+    "note": "Số thực tế, phát hành 14/12/2026. Giảm trở lại: thu phí DVVH chỉ 8.000.000.000 đ, đồng thời trả nợ gốc vay dài hạn cá nhân 5.000.000.000 đ và nộp thuế TNDN 2.000.000.000 đ; dòng tiền thực chất âm 7.331.826.764 đ."
+   },
+   {
+    "m": "T11/26",
+    "cash": 42652683254,
+    "net": 10322929370,
+    "note": "ĐỈNH TIỀN CỦA NĂM và là mốc tiền thực tế mới nhất, chỉ cách ngày chốt 15 ngày. Cao hơn đỉnh cũ 30/06 (38.876.331.030 đ) là 3.776.352.224 đ. Thu phí DVVH 19.786.460.612 đ, dòng tiền thực chất dương 10.322.929.370 đ. PHẢI ĐỌC KÈM: mục III của báo cáo cho thấy 24,8 tỷ đ là các khoản đã ghi nhận chi phí nhưng CHƯA thanh toán (lương T11, lương T13 và KPI, thuế TNCN–TNDN, thuế GTGT, BHXH và NCC), nên số dư này không phải tiền tự do; và đến 14/12/2026 tiền trong tài khoản thanh toán chỉ còn 8,9 tỷ đ, phần còn lại 34 tỷ đ nằm ở sổ tiết kiệm."
    }
   ],
-  "MOM_CASH_NOTE": "Cột T7/26 nay là SỐ THỰC TẾ, thay cho ước tính kế hoạch mà trang này mang suốt bốn kỳ. Nguồn: ảnh chụp báo cáo dòng tiền tháng 7/2026 của P.TCKT, xuất hiện trong thư mục Drive 09 TCKT ngày 17/11/2026 — tiền 4,92 tỷ đ cộng tiết kiệm 25 tỷ đ, tổng khoảng 29,92 tỷ đ tại 31/07/2026. Số này THẤP HƠN ước tính kế hoạch cũ (33.807.606.624 đ) khoảng 3,89 tỷ đ, và thấp hơn cả số dư kế hoạch trong file kế hoạch (33.514.597.824 đ) khoảng 3,59 tỷ đ; tức cả hai ước tính trước đây đều lạc quan hơn thực tế. Hai giới hạn phải đọc kèm: (1) số chỉ làm tròn đến 10 triệu đ vì chỉ đọc được qua ảnh chụp, nên mức giảm 8.956.331.030 đ và tỷ lệ −23,0% là xấp xỉ; (2) cột dòng tiền thực chất T7 để TRỐNG vì báo cáo không có tổng thu và tổng chi, nên mốc dòng tiền thực chất gần nhất vẫn là tháng 6/2026. Các tháng T8, T9, T10 và T11/2026 vẫn không có số dư tiền thực tế nào.",
+  "MOM_CASH_NOTE": "CHUỖI TIỀN NAY ĐẦY ĐỦ TỪ T12/2025 ĐẾN T11/2026, KHÔNG CÒN Ô TRỐNG NÀO. Nguồn: tệp gốc bảng tính đính kèm báo cáo tổng hợp tình hình tài chính tháng 11/2026 của P.TCKT, phát hành QUA HỘP THƯ ngày 14/12/2026 — lần đầu kể từ 04/05/2026 một báo cáo tài chính định kỳ đến qua kênh quan sát được dưới dạng tệp gốc có dấu thời gian. Một lần phát hành này lấp kín khoảng trống bốn tháng: 31/08/2026 là 27.518.351.894 đ, 30/09/2026 là 39.661.580.648 đ, 31/10/2026 là 32.329.753.884 đ và 30/11/2026 là 42.652.683.254 đ. Cột T7/26 cũng được thay bằng số đến đơn vị đồng (29.922.363.542 đ), lệch 2.363.542 đ so với con số ~29,92 tỷ đ đọc qua ảnh chụp ở kỳ trước — ước tính cũ ĐÚNG HƯỚNG. Dòng tiền thực chất của cả T7 đến T11 nay cũng có, nên khoảng trống dòng tiền 154 ngày đã đóng hoàn toàn. BA ĐIỀU PHẢI ĐỌC KÈM. (1) Mốc 30/11 là ĐỈNH TIỀN CỦA NĂM, kéo số tháng cầm cự gồm thuế và capex từ 3,09 lên 4,41 tháng và ra khỏi vùng sát ngưỡng ĐỎ — nhưng mục III của báo cáo cho thấy 24,8 tỷ đ trong số đó là các khoản đã ghi nhận chi phí nhưng CHƯA thanh toán, nên đây không phải tiền tự do. (2) Đến 14/12/2026 tổng tiền vẫn khoảng 42,9 tỷ đ nhưng cơ cấu đã dịch mạnh: tài khoản thanh toán chỉ còn 8,9 tỷ đ, tiết kiệm lên 34 tỷ đ; hai số này là số làm tròn theo đúng cách báo cáo ghi. (3) Chuỗi dao động rất mạnh và bám theo lịch thu phí DVVH chứ không theo hoạt động: các tháng thu được phí lớn (T9, T11) dương mạnh, các tháng thu ít hoặc không thu (T7 thu 0 đ, T8 thu 3,5 tỷ đ, T10 thu 8,0 tỷ đ) thì âm. Đó chính là rủi ro mà mục II của báo cáo tự nêu: nguồn thu tập trung vào một CĐT không có kế hoạch thanh toán cụ thể thì dòng tiền của Omni không dự báo được.",
   "MOM": [
    {
     "m": "T1/26",
@@ -188,25 +241,33 @@
    },
    {
     "m": "T9/26",
-    "dt": null,
-    "cp": null,
-    "ln": null,
-    "ns": null,
-    "note": "Quá hạn 31 ngày tại 15/11/2026 — PnL kỳ T9 (hạn 15/10/2026) KHÔNG được phát hành. Không có doanh thu, chi phí hay lợi nhuận tháng 9 để đưa vào chuỗi."
+    "dt": 15248956937,
+    "cp": 9354172633,
+    "ln": 6011896377,
+    "ns": 8548651042,
+    "note": "SỐ THỰC TẾ, phát hành 14/12/2026 sau khi quá hạn 60 ngày. Tháng tốt: biên LNTT 39,42% và CPNS/DT 56,06%, trở lại trong ngưỡng sau khi T8 vượt 65%. Cột Chi phí dùng định nghĩa GỘP của sheet PnL tóm tắt, khớp đẳng thức với LNTT — khác định nghĩa của các cột T1–T6 công bố từ trước, xem phần hạn chế."
    },
    {
     "m": "T10/26",
-    "dt": null,
-    "cp": null,
-    "ln": null,
-    "ns": null,
-    "note": "PnL kỳ T10 đến hạn 15/11/2026 — đúng ngày chốt kỳ — và chưa nhận được tại thời điểm chốt. Hai kỳ PnL liên tiếp không về. Báo cáo chi phí lương tháng 10 (05/11) có số nhân sự thực tế khoảng 6,744 tỷ đ nhưng thuộc kênh báo cáo lương, khác phạm vi PnL (xem cảnh báo #13), nên KHÔNG được đưa vào chuỗi này."
+    "dt": 16067075153,
+    "cp": 8898803579,
+    "ln": 7293522234,
+    "ns": 7991718412,
+    "note": "SỐ THỰC TẾ, phát hành 14/12/2026 sau khi quá hạn 29 ngày. Tháng tốt nhất của năm về lợi nhuận: LNTT 7.293.522.234 đ, biên 45,39%, CPNS/DT 49,74% — thấp nhất của chuỗi T7–T11. Doanh thu 16.067.075.153 đ cũng là cao nhất năm."
+   },
+   {
+    "m": "T11/26",
+    "dt": 8302961975,
+    "cp": 11125888560,
+    "ln": -2736119318,
+    "ns": 10284041814,
+    "note": "THÁNG LỖ DUY NHẤT CỦA NĂM: LNTT âm 2.736.119.318 đ, biên −32,95%. Doanh thu rơi 48,3% còn 8.302.961.975 đ (phần rơi nằm trọn ở phí DVVH: 8.259.822.818 đ so với 16.011.456.463 đ của T10) trong khi chi phí nhân sự lên 10.284.041.814 đ, cao nhất năm, nên CPNS/DT đạt 123,86%. Khoản bất thường lớn nhất: Phúc lợi khác 1.850.205.317 đ, báo cáo ghi 'Khám sức khỏe NV', so với 79–305 triệu đ các tháng khác. Báo cáo KHÔNG giải thích vì sao doanh thu rơi — xem cảnh báo #16 và #24."
    }
   ],
   "MOM_CALLOUT": {
    "level": "red",
-   "head": "Chuỗi PnL đứt ba kỳ liền (T9, T10 và nay T11 đang đếm), trong khi chuỗi tiền vừa có điểm thực tế đầu tiên sau năm tháng — và điểm đó thấp hơn mọi ước tính trước đó",
-   "body": "Tính đến 01/12/2026, PnL kỳ T9/2026 quá hạn 47 ngày (hạn 15/10), PnL kỳ T10/2026 quá hạn 16 ngày (hạn 15/11), và PnL kỳ T11/2026 đến hạn 15/12; không kỳ nào được phát hành qua bất kỳ kênh nào quan sát được, nên các cột T9/26 và T10/26 trong chuỗi vẫn TRỐNG. Điểm dữ liệu PnL thực tế gần nhất vẫn là tháng 8/2026, công bố 16/09 — nay đã 76 ngày. Hệ quả giám sát không đổi và nặng thêm: phát hiện chi phí nhân sự tháng 8 chiếm 71,52% doanh thu, vượt ngưỡng cảnh báo 65%, kéo biên LNTT từ 41,25% (T7) xuống 23,30% (T8), bước sang kỳ giám sát thứ tư mà vẫn không có tháng thứ ba để kết luận là biến động một lần hay xu hướng. Ngược lại, chuỗi TIỀN có thay đổi lớn trong kỳ: cột T7/26 chuyển từ ước tính kế hoạch sang số thực tế ~29,92 tỷ đ, nhờ một ảnh chụp báo cáo dòng tiền T7 xuất hiện trong thư mục Drive ngày 17/11/2026, tức 102 ngày sau hạn phát hành. Số thực tế này thấp hơn ước tính cũ khoảng 3,89 tỷ đ và cho thấy tiền sẵn có giảm 23,0% chỉ trong tháng 7, với nguyên nhân được chính báo cáo nêu: cả hai CĐT không thanh toán đồng phí DVVH nào trong tháng. Tính trên mốc thực tế đó, số tháng cầm cự gồm thuế và capex là ~3,09 tháng, sát ngưỡng ĐỎ dưới 3 tháng — và khoảng 6,3 tỷ đ thuế đã gia hạn sẽ đáo hạn vào 21/12 và 30/12/2026. Mốc tiền duy nhất có được đã cũ 123 ngày, nên không có cách nào đánh giá khả năng chi trả khoản đó từ dữ liệu hiện có."
+   "head": "CHUỖI PnL NỐI LIỀN TRỞ LẠI SAU BA KỲ ĐỨT — và thứ nó để lộ ra là một tháng LỖ: T9 và T10 rất tốt (LNTT 6,01 và 7,29 tỷ đ, biên 39,42% và 45,39%) nhưng T11 LỖ TRƯỚC THUẾ 2.736.119.318 đ, tháng lỗ duy nhất của 2026. Cùng lúc chuỗi TIỀN đạt đỉnh năm 42.652.683.254 đ tại 30/11 — hai chiều ngược nhau, và lời giải nằm ở 24,8 tỷ đ nghĩa vụ đã ghi nhận nhưng chưa thanh toán",
+   "body": "Tính đến 15/12/2026, báo cáo tổng hợp tình hình tài chính T11/2026 phát hành qua hộp thư ngày 14/12 kèm tệp gốc bảng tính đã lấp kín cả hai chuỗi: PnL của T9, T10 và T11, và tiền của 31/08, 30/09, 31/10 và 30/11. Bảy dòng tuân thủ chuyển sang ĐÃ NHẬN trong một ngày, tỷ lệ từ 3/20 lên 10/23, và PnL kỳ T11 còn về TRƯỚC hạn 1 ngày — dòng đầu tiên của chuỗi T7–T11 không bị muộn. VỀ KINH DOANH: phát hiện chi phí nhân sự tháng 8 vượt ngưỡng 65% doanh thu nay đã có đủ tháng đối chứng, và kết luận không phải là cái đã giả định suốt bốn kỳ — chuỗi đầy đủ là T7 52,85%, T8 71,52%, T9 56,06%, T10 49,74%, T11 123,86%, tức tỷ lệ dao động mạnh theo DOANH THU từng tháng chứ không trôi một chiều, và cả hai lần vượt ngưỡng đều rơi đúng vào hai tháng doanh thu thấp nhất. Luỹ kế T1–T11 tỷ lệ này là 62,25%, vẫn trong ngưỡng, và luỹ kế vẫn lãi 40.541.846.948 đ với biên 31,31%. Vấn đề là tháng 11: doanh thu thấp hơn mức nền trung bình T1–T10 (12.117.518.004 đ) là 31,5% trong khi chi phí cao hơn mức nền (7.877.183.951 đ) là 41,2%, hai chiều cộng lại thành khoản lỗ. Báo cáo KHÔNG giải thích vì sao doanh thu rơi; cơ chế nêu ở cảnh báo #16 — hóa đơn tháng 10 xuất theo số hợp đồng cũ, phần chênh 'điều chỉnh vào phí tháng 11 và tháng 12/2026' — khớp với hình dạng chuỗi nhưng chưa được xác nhận, nên chưa phân định được đây là hệ quả kỹ thuật của việc xuất hóa đơn hay một tháng kinh doanh lỗ thật. VỀ TIỀN: số dư 30/11 là đỉnh năm và kéo số tháng cầm cự gồm thuế và capex lên 4,41 tháng, ra khỏi vùng sát ngưỡng ĐỎ mà kỳ trước cảnh báo; nhưng chính báo cáo giải thích vì sao — tiền nhiều hơn lợi nhuận dự kiến 24,7 tỷ đ và nguyên nhân gần trọn là 24,8 tỷ đ các khoản CHƯA THANH TOÁN. Và nút thắt đã có ngày: T12/26 cùng T1/27 cần khoảng 39 tỷ đ trong khi tài khoản thanh toán tại 14/12 chỉ còn 8,9 tỷ đ và 23,6 tỷ đ phí DVVH Q4 phải thu 'chưa có kế hoạch cụ thể'. LƯU Ý CUỐI: toàn bộ số liệu này là bản 'V1 – Gửi LĐ', LNTT luỹ kế được chính báo cáo ghi là số DỰ KIẾN, nên chưa phải số quyết toán."
   }
  },
  "pages": "https://ttrng3.github.io/Ops-Dashboard/",
