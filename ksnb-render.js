@@ -250,7 +250,7 @@ function render(p){
        <div class="kpi"><div class="lb">Số mục ĐỎ trong kỳ</div><div class="vl">${p.flags.filter(f=>f.level==='red').length} / ${p.flags.length}</div><div class="sb">Rà soát bắt buộc 8 mục</div></div>
      </div>`
      +p.flags.map(f=>{
-       const d=days(f.since,p.asOf);
+       const d=Math.max(0,days(f.since,p.asOf)); // an item added after the period's asOf shows 0, not a negative age
        return `<div class="flag ${LV[f.level]}"><div class="fh">
          <span class="fn">#${f.n}</span><span class="ft">${esc(f.title)}</span>
          <span class="chip ${LV[f.level]}">${f.level==='red'?'ĐỎ':f.level==='amber'?'CAM':'OK'}</span>
